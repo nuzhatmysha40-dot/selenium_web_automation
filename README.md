@@ -4,18 +4,18 @@ The main goal is to understand browser automation and how Selenium performs real
 I created as a learning project to explore Java-based web automation using Selenium.
 
 Technology used:
-Java
-Selenium WebDriver
-IntelliJ IDEA
-Maven
-Google Chrome
+Java,
+Selenium WebDriver,
+IntelliJ IDEA,
+Maven,
+Google Chrome,
 
 Website:
 https://www.saucedemo.com/
 
 Test Credentials:
-Username: standard_user
-Password: secret_sause
+Username: standard_user;
+Password: secret_sause;
 These are publicly provided test credentials for SauseDemo
 
 How to run:
